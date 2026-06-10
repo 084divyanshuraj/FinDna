@@ -9,7 +9,7 @@ A personal finance analysis web app built for the **SRUJANA Hackathon** at SVPEC
 [![TypeScript](https://img.shields.io/badge/TypeScript-90.6%25-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Python](https://img.shields.io/badge/Python-8.3%25-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Hackathon](https://img.shields.io/badge/SRUJANA-Hackathon%202026-orange?style=for-the-badge)](https://srujana2026.in/)
-[![SVPEC](https://img.shields.io/badge/SVPEC-Vizag-blue?style=for-the-badge)](https://svpec.edu.in/)
+[![SVPEC](https://img.shields.io/badge/SVPEC-Vizag-blue?style=for-the-badge)](https://svpec.edu.in/) 
 
 </div>
 
