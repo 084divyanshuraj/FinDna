@@ -72,7 +72,7 @@ FinDNA/
 
 ```bash
 git clone https://github.com/084divyanshuraj/FinDNA.git
-cd FinDNA
+cd FinDNA #change to FinDNA folder
 ```
 
 ### 2. Setup the Backend
@@ -124,6 +124,6 @@ This project is open source and available under the [MIT License](LICENSE).
 
 <div align="center">
 
-Made with ❤️ by Team Initiate · Vignan University · SRUJANA 2026
+Made with ❤️ and a lot of code by Team Initiate · Vignan University · SRUJANA 2026
 
 </div>
